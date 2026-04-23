@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Music Player",
+  "description": "A retro neon-themed Snake game bundled with a built-in AI synthwave music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
